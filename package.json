@@ -1,7 +1,7 @@
 {
-  "name": "nextjs-postgresql-template",
+  "name": "life-style-coach",
   "private": true,
-  "homepage": "https://manishwarsingh.github.io/My_Portfolio",
+  "homepage": "https://JyotiWellnessCoach.github.io/Life_Style_Coach",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,8 +9,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist --repo https://manishwarsingh:${GH_TOKEN}@github.com/manishwarsingh/My_Portfolio.git --branch gh-pages"
-    
+    "deploy": "gh-pages -d out -t"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
@@ -33,6 +32,7 @@
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
     "eslint-config-next": "16.2.6",
+    "gh-pages": "^6.3.0",
     "postcss": "8.5.8",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3"
