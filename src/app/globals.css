@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-400: #f5c842;
+  --color-gold-500: #e6b800;
+  --color-gold-600: #cc9f00;
+
+  --font-family-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-heading: var(--font-playfair), ui-serif, Georgia,
+    "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #f3f4f6;
+}
+
+::selection {
+  background-color: rgba(230, 184, 0, 0.3);
+  color: #ffffff;
+}
